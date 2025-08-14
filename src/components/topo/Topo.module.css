@@ -1,0 +1,67 @@
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 100px;
+    background-color: #50455C;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.logoTopo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100px;
+}
+
+.navTopo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.navTopo a {
+    font-weight: bolder;
+    position: relative;
+    color: #37db6b;
+    padding: 8px 12px;
+    transition: all 0.3s ease;
+}
+
+.navTopo a:is(:hover, :focus) {
+    background-color: #8737db;
+    color: #db9937;
+    border-radius: 10px;
+}
+
+@media (max-width:768px) {
+    .topo {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 20px;
+    }
+
+    .navTopo {
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+        width: auto;
+    }
+
+    .navTopo a {
+        width: auto;
+        padding: 10px 0;
+        border-bottom: none;
+    }
+
+    .logoTopo {
+        max-width: 80px;
+        margin-bottom: 0;
+    }
+}
