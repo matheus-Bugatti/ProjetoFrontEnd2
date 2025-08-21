@@ -2,8 +2,8 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 100px;
-    background-color: #50455C;
+    padding: 30px 100px;
+    background-color: #314955;
     position: fixed;
     top: 0;
     left: 0;
@@ -26,16 +26,17 @@
 }
 
 .navTopo a {
+    font-size: 25px;
     font-weight: bolder;
     position: relative;
-    color: #37db6b;
-    padding: 8px 12px;
+    color: #fff;
+    padding: 16px 20px;
     transition: all 0.3s ease;
 }
 
 .navTopo a:is(:hover, :focus) {
-    background-color: #8737db;
-    color: #db9937;
+    background-color: #80BDDD;
+    color: #314955;
     border-radius: 10px;
 }
 
