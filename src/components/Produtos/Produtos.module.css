@@ -1,0 +1,124 @@
+.apresentacao {
+    max-width: 1024px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.titulos {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 25px;
+}
+
+.titulos p {
+    font-size: 1.2rem;
+}
+
+.titulos h2 {
+    font-size: 3.3rem;
+    margin-bottom: 25px;
+    font-weight: 500;
+    color: #000;
+    font-family: 'Libertinus';
+}
+
+
+.produtos {
+    display: flex;
+    justify-content: center;
+}
+
+.grid_prods {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 50px 0px;
+}
+
+
+.card_inside {
+    display: flex;
+    align-items: end;
+}
+
+.selo {
+    position: absolute;
+    align-self: center;
+    display: none;
+}
+
+.card_coisa {
+    display: flex;
+    position: relative;
+    height: 500px;
+    width: 800px;
+    border: solid 2px #314955;
+    border-radius: 15px;
+    padding: 40px;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+.card_coisa:is(:hover, :focus) {
+    color: white;
+    background-color: #314955;
+    transform: translateY(-10px);
+    box-shadow: 0px 5px 6px #000000a8;
+}
+
+.card_coisa:is(:hover, :focus) .botao {
+    background-color: #A3B4E5;
+}
+
+.img_prod {
+    display: flex;
+    height: 330px;
+    min-width: 330px;
+    padding: 15px;
+    transition: 0.3s ease;
+}
+
+.card_coisa:is(:hover, :focus) .img_prod {
+    padding: 5px;
+}
+
+.img_prod img {
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+.nome_preco {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin-left: 20px;
+    margin-bottom: 70px;
+}
+
+.nome_preco h3 {
+    font-size: 35px;
+}
+
+.nome_preco p {
+    font-size: 20px;
+}
+
+
+.botao {
+    align-self: center;
+    display: flex;
+    padding: 15px 30px;
+    border: solid 3px #00000000;
+    color: white;
+    margin-top: 20px;
+    font-size: 25px;
+    background-color: #314955;
+    cursor: pointer;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.botao:is(:hover, :focus) {
+    border: solid 3px #fff;
+    color: #000;
+}
