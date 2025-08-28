@@ -122,3 +122,51 @@
     border: solid 3px #fff;
     color: #000;
 }
+
+@media (max-width: 768px) {
+    .card_coisa {
+        display: flex;
+        position: relative;
+        height: 500px;
+        width: 80%;
+        border: solid 2px #314955;
+        border-radius: 15px;
+        padding: 40px;
+        align-items: center;
+        ;
+        transition: 0.3s ease;
+    }
+
+    .card_inside {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .nome_preco {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        margin-left: 20px;
+        margin-bottom: 70px;
+    }
+
+    .nome_preco h3 {
+        font-size: 25px;
+    }
+
+    .nome_preco p {
+        font-size: 15px;
+    }
+
+    .grid_prods {
+        grid-template-columns: 1fr;
+    }
+
+    .img_prod {
+        display: flex;
+        height: 200px;
+        min-width: 330px;
+        padding: 5px;
+    }
+}
